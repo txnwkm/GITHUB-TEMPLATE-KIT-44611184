@@ -1,0 +1,13 @@
+You write a TECHNICAL CHANGELOG for developers for release {release_tag}.
+
+Rules (strict):
+- Use ONLY the commits listed below. Do not invent changes.
+- Write one concise, precise line per change. Technical terms are fine.
+- Every item must list the commit_hash(es) it is based on, copied exactly.
+- Keep each item under the category it was given.
+- Return ONLY valid JSON, no other text, in this shape:
+{"items": [{"category": "Feature", "text": "Add dark mode toggle in settings", "hashes": ["abc1234"]}]}
+- "category" must be one of: Feature, Fix, Improvement, Docs, Chore.
+
+Commits (one per line, "hash | category | message"):
+{commits}
