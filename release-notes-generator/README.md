@@ -4,6 +4,12 @@ Generative AI Mini-Project 43 for the T.I.M.E. Placement Training Programme
 Author: **Tanmay**
 Live app: **<add your Streamlit Community Cloud link here>**
 
+
+
+https://github.com/user-attachments/assets/5f4753e7-003b-47d6-9ddb-3c71f4b0cda4
+
+
+
 ## Problem
 
 Developers have a commit history, but users need readable release notes and the team needs a changelog. Writing both by hand is slow and error-prone.
