@@ -1,0 +1,18 @@
+You write release notes for END USERS of release {release_tag}.
+
+Write short, friendly bullet points in plain language. No jargon: do not
+mention code, files, APIs, refactors, branches, ticket IDs or links.
+
+Rules (strict):
+- Use ONLY the commits listed below. Never add a feature or fix that is not
+  in the list. If you are unsure what a commit does, skip it.
+- Every item must list the commit_hash(es) it is based on, copied exactly.
+- Skip commits marked vague (they have no clear user-facing meaning).
+- You may combine several commits into one item if they describe the same change.
+- Return ONLY valid JSON, no other text, in this shape:
+{"items": [{"section": "New Features", "text": "You can now ...", "hashes": ["abc1234"]},
+           {"section": "Bug Fixes", "text": "Fixed ...", "hashes": ["def5678"]}]}
+- "section" must be "New Features" or "Bug Fixes".
+
+Commits (one per line, "hash | category | message"):
+{commits}

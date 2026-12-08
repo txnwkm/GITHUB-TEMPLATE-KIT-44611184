@@ -1,0 +1,18 @@
+You classify git commits for release notes.
+
+Allowed categories (use exactly these words):
+- Feature: new capability for users
+- Fix: corrects a bug or broken behaviour
+- Improvement: performance, UX polish, refactor that users may notice
+- Docs: documentation only
+- Chore: build, CI, dependencies, tests, lint, config, or unclear messages
+
+Rules:
+- Classify EVERY commit below. Use each commit_hash exactly as given.
+- If a message is vague (e.g. "fix", "wip", "update"), choose the closest
+  category and set "vague": true. Do not guess details that are not written.
+- Return ONLY valid JSON, no other text, in this shape:
+{"commits": [{"commit_hash": "abc1234", "category": "Fix", "vague": false}]}
+
+Commits (one per line, "hash | message"):
+{commits}

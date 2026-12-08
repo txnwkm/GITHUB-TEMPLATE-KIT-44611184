@@ -1,0 +1,91 @@
+commit_hash,author,date,message,files_changed,release_tag
+4eb3ef0,dev_echo,2026-06-01,feat(notifications): email alerts for failed payments,10,v1.0.0
+dc5133c,dev_bravo,2026-06-01,fix(auth): session expires too early on mobile,3,v1.0.0
+f4c85c2,dev_alpha,2026-06-02,fixed typo causing 500 on /api/orders,1,v1.0.0
+1598231,dev_alpha,2026-06-02,"feat: multi-language support (Hindi, Tamil)",8,v1.0.0
+aae542a,dev_alpha,2026-06-03,docs: fix broken links in contributing guide,6,v1.0.0
+239fbd1,dev_delta,2026-06-03,perf(db): add index on orders.created_at,10,v1.0.0
+b42493d,dev_delta,2026-06-04,docs: update README setup steps,3,v1.0.0
+340a3f8,dev_foxtrot,2026-06-04,feat: add CSV import for contacts,14,v1.0.0
+c2126c6,dev_foxtrot,2026-06-05,fixed typo causing 500 on /api/orders,7,v1.0.0
+dacb155,dev_bravo,2026-06-05,feat: add dark mode toggle to settings page,11,v1.0.0
+97b66cc,dev_bravo,2026-06-06,feat: add dark mode toggle to settings page,8,v1.0.0
+3003b87,dev_bravo,2026-06-06,fix: password reset link broken see https://tracker.internal/TICKET-881,13,v1.0.0
+70373d6,dev_delta,2026-06-07,bugfix: search returns duplicate results,2,v1.0.0
+c3aa844,dev_foxtrot,2026-06-07,feat: support login with Google OAuth,4,v1.0.0
+28f82fa,dev_bravo,2026-06-08,feat: show order history on profile page,4,v1.0.0
+6f49e9f,dev_delta,2026-06-08,add bulk delete for saved items,15,v1.0.0
+fdd2640,dev_foxtrot,2026-06-09,chore(ci): update GitHub Actions workflow,13,v1.0.0
+2766185,dev_delta,2026-06-09,chore: upgrade pandas to 2.2,7,v1.0.0
+aee8f43,dev_charlie,2026-06-10,feat: show order history on profile page,6,v1.0.0
+cea967e,dev_bravo,2026-06-10,fix,5,v1.0.0
+7915944,dev_bravo,2026-06-11,chore: fix lint warnings,3,v1.0.0
+68fc583,dev_foxtrot,2026-06-11,ui: better spacing on mobile nav,6,v1.0.0
+d9834c1,dev_delta,2026-06-12,"feat: multi-language support (Hindi, Tamil)",8,v1.0.0
+f30ff29,dev_alpha,2026-06-12,improve: reduce bundle size by 20%,12,v1.0.0
+6e2df45,dev_charlie,2026-06-13,Merge branch 'develop' into release/v1.0.0,5,v1.0.0
+a12a50b,dev_bravo,2026-07-10,feat: show order history on profile page,14,v1.1.0
+e102736,dev_echo,2026-07-10,feat: support login with Google OAuth,4,v1.1.0
+c133902,dev_echo,2026-07-11,implement keyboard shortcuts for editor,11,v1.1.0
+788c55a,dev_delta,2026-07-11,wip,11,v1.1.0
+daeb6ed,dev_foxtrot,2026-07-12,perf(db): add index on orders.created_at,14,v1.1.0
+4e1532e,dev_alpha,2026-07-12,feat: add CSV import for contacts,2,v1.1.0
+8c7f07a,dev_charlie,2026-07-13,feat: export reports as PDF,7,v1.1.0
+023d126,dev_foxtrot,2026-07-13,feat: export reports as PDF,9,v1.1.0
+d0bab9d,dev_echo,2026-07-14,fix: crash when uploading empty file,8,v1.1.0
+20010d8,dev_charlie,2026-07-14,ui: better spacing on mobile nav,5,v1.1.0
+e913c98,dev_charlie,2026-07-15,feat: export reports as PDF,6,v1.1.0
+63dabe9,dev_alpha,2026-07-15,feat: add CSV import for contacts,6,v1.1.0
+53eddf5,dev_bravo,2026-07-16,fixed typo causing 500 on /api/orders,12,v1.1.0
+fd3aa93,dev_echo,2026-07-16,fix: chart labels overlap on small screens,9,v1.1.0
+f8cc100,dev_bravo,2026-07-17,improve error messages on signup form,4,v1.1.0
+a4ed087,dev_echo,2026-07-17,improve error messages on signup form,5,v1.1.0
+051943e,dev_foxtrot,2026-07-18,improve error messages on signup form,5,v1.1.0
+702885e,dev_echo,2026-07-18,feat: add dark mode toggle to settings page,15,v1.1.0
+c94b2be,dev_foxtrot,2026-07-19,feat: show order history on profile page,14,v1.1.0
+f2344fd,dev_charlie,2026-07-19,feat: show order history on profile page,5,v1.1.0
+4eba047,dev_bravo,2026-07-20,feat: show order history on profile page,2,v1.1.0
+e0ca957,dev_bravo,2026-07-20,perf(db): add index on orders.created_at,9,v1.1.0
+ca77a7f,dev_alpha,2026-07-21,improve error messages on signup form,6,v1.1.0
+fa3c109,dev_charlie,2026-07-21,chore: update .gitignore,5,v1.1.0
+1a11fc3,dev_bravo,2026-07-22,feat(search): add filters for date range,1,v1.1.0
+db27380,dev_delta,2026-07-22,chore(ci): update GitHub Actions workflow,13,v1.1.0
+7afdbb2,dev_delta,2026-07-23,Merge branch 'develop' into release/v1.1.0,14,v1.1.0
+bdf2163,dev_delta,2026-08-20,add bulk delete for saved items,4,v1.2.0
+52b50e7,dev_foxtrot,2026-08-20,fix: crash when uploading empty file,9,v1.2.0
+a5fd5e1,dev_alpha,2026-08-21,fix: password reset link broken see https://tracker.internal/TICKET-881,13,v1.2.0
+1d09e84,dev_charlie,2026-08-21,refactor: simplify payment service,5,v1.2.0
+cbc3a9b,dev_foxtrot,2026-08-22,chore: fix lint warnings,6,v1.2.0
+ee050d0,dev_alpha,2026-08-22,ui: better spacing on mobile nav,5,v1.2.0
+51c6ce4,dev_bravo,2026-08-23,chore: upgrade pandas to 2.2,9,v1.2.0
+5782259,dev_charlie,2026-08-23,feat: add CSV import for contacts,5,v1.2.0
+eb1b230,dev_charlie,2026-08-24,improve: reduce bundle size by 20%,2,v1.2.0
+7808d60,dev_alpha,2026-08-24,chore: update .gitignore,6,v1.2.0
+e68a182,dev_delta,2026-08-25,docs: update README setup steps,4,v1.2.0
+68ccd19,dev_delta,2026-08-25,docs: fix broken links in contributing guide,7,v1.2.0
+31eda66,dev_delta,2026-08-26,feat(notifications): email alerts for failed payments,14,v1.2.0
+4bc6507,dev_alpha,2026-08-26,feat: export reports as PDF,7,v1.2.0
+10eb479,dev_alpha,2026-08-27,docs(changelog): add migration notes,1,v1.2.0
+cb7487e,dev_alpha,2026-08-27,feat: add dark mode toggle to settings page,5,v1.2.0
+0a66ea5,dev_echo,2026-08-28,fix: crash when uploading empty file,9,v1.2.0
+3cf9294,dev_bravo,2026-08-28,fix,6,v1.2.0
+d30e04f,dev_delta,2026-08-29,fix: images not loading on slow networks,9,v1.2.0
+bcdd91f,dev_foxtrot,2026-08-29,chore: bump dependencies,10,v1.2.0
+13059fb,dev_foxtrot,2026-08-30,ui: better spacing on mobile nav,4,v1.2.0
+ba2205f,dev_charlie,2026-08-30,feat(notifications): email alerts for failed payments,3,v1.2.0
+5a01034,dev_foxtrot,2026-08-31,docs: fix broken links in contributing guide,10,v1.2.0
+286530d,dev_echo,2026-08-31,refactor: simplify payment service,14,v1.2.0
+a82dc40,dev_alpha,2026-09-01,fixed typo causing 500 on /api/orders,15,v1.2.0
+e5321e2,dev_echo,2026-09-01,docs: add API usage examples,13,v1.2.0
+301f519,dev_foxtrot,2026-09-02,Merge branch 'develop' into release/v1.2.0,10,v1.2.0
+a62d785,dev_foxtrot,2026-09-15,chore: update .gitignore,7,v1.2.1
+b8e7c8c,dev_foxtrot,2026-09-15,wip,15,v1.2.1
+334fb13,dev_delta,2026-09-16,test: add unit tests for cart service,6,v1.2.1
+e1eb1aa,dev_bravo,2026-09-16,wip,3,v1.2.1
+1ab9064,dev_alpha,2026-09-17,wip,6,v1.2.1
+0c26030,dev_alpha,2026-09-17,chore: fix lint warnings,8,v1.2.1
+d60828a,dev_alpha,2026-09-18,chore: update .gitignore,1,v1.2.1
+19292d9,dev_charlie,2026-09-18,chore: rename config variables,7,v1.2.1
+fe8ae28,dev_bravo,2026-09-19,chore: rename config variables,12,v1.2.1
+91d7745,dev_delta,2026-09-19,chore: upgrade pandas to 2.2,15,v1.2.1
+a3d1339,dev_foxtrot,2026-09-20,Merge branch 'develop' into release/v1.2.1,27,v1.2.1
